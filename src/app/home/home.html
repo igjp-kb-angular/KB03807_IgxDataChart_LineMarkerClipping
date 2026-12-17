@@ -1,0 +1,15 @@
+<div style="max-width: 600px; padding: 24px; margin: auto">
+  <igx-data-chart width="300px" height="300px" [dataSource]="data()">
+    <igx-numeric-y-axis #yAxis1 name="yAxis1"></igx-numeric-y-axis>
+    <igx-category-x-axis
+      #xAxis1
+      name="xAxis1"
+      label="CountryName"
+      interval="1"
+      [useClusteringMode]="true"
+      majorStroke="lightgray"
+    ></igx-category-x-axis>
+    <igx-line-series name="series1" [xAxis]="xAxis1" [yAxis]="yAxis1" valueMemberPath="Pop1995" markerType="Circle"></igx-line-series>
+    <igx-line-series name="series2" [xAxis]="xAxis1" [yAxis]="yAxis1" valueMemberPath="Pop2005" markerType="Circle"></igx-line-series>
+  </igx-data-chart>
+</div>
